@@ -1,0 +1,16 @@
+asset,type,source_url,author,license,redistribution,attribution_required,accessed,status,reason
+Procedural fixed-wing UAV mesh (ProceduralUavGeometry),3D geometry generated in C++,in-repo source (apps/ground-control),AeroCommand project,MIT (project license),yes,no (project notice),2026-11-28,ACCEPTED,Original generic unarmed twin-boom pusher; no binary asset; no brand or real-product likeness
+Procedural synthetic terrain (TerrainGeometry),3D geometry generated in C++,in-repo source,AeroCommand project,MIT,yes,no,2026-11-28,ACCEPTED,Deterministic height field; explicitly not real geography
+Procedural 2D map backdrop,QML drawing,in-repo source,AeroCommand project,MIT,yes,no,2026-11-28,ACCEPTED,Offline synthetic backdrop under geo-correct Qt Location overlay
+Qt Quick 3D 6.8.3 runtime,library,https://code.qt.io/cgit/qt/qtquick3d.git (kit SBOM sbom/qtquick3d-6.8.3.spdx),The Qt Company,LicenseRef-Qt-Commercial OR GPL-3.0-only,binary redistribution under GPLv3 terms (or commercial),yes (GPLv3 notices),2026-11-28,ACCEPTED-OPTIONAL,Build option AEROCOMMAND_ENABLE_QUICK3D; not redistributed in repo
+Qt Shader Tools 6.8.3,library,kit SBOM sbom/qtshadertools-6.8.3.spdx,The Qt Company + glslang contributors,Qt module GPL-3.0-only/commercial; bundled glslang BSD-3/Apache-2.0/GPL-3.0+ w/ Bison exception,binary only,yes,2026-11-28,ACCEPTED-OPTIONAL,Runtime dependency of Qt Quick 3D
+Qt Quick Timeline 6.8.3,library,kit SBOM sbom/qtquicktimeline-6.8.3.spdx,The Qt Company,LicenseRef-Qt-Commercial OR GPL-3.0-only,binary only,yes,2026-11-28,INSTALLED-UNUSED,Installed as Quick 3D companion; not linked by AeroCommand
+Qt Location 6.8.3 (itemsoverlay / osm plugins),library,kit SBOM sbom/qtlocation-6.8.3.spdx,The Qt Company,LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only,yes (LGPL),yes,2026-11-28,ACCEPTED (pre-existing),Already used
+OpenStreetMap standard tiles,map imagery,https://operations.osmfoundation.org/policies/tiles/,OSM contributors / OSMF,ODbL data; tile server usage policy,NO bundling or prefetch,yes (© OpenStreetMap contributors),2026-11-28,OPT-IN ONLY,Online background only with --online-map; never cached into repo
+Khronos glTF-Sample-Assets,3D models,https://github.com/KhronosGroup/glTF-Sample-Assets,various,per-model (CC0/CC-BY/other),varies,varies,2026-11-28,REJECTED,No generic fixed-wing UAV model available
+Poly Haven models/HDRIs,3D/textures,https://polyhaven.com/license,Poly Haven,CC0,yes,no,2026-11-28,NOT NEEDED,No UAV models; HDRI unnecessary
+Sketchfab drone models,3D models,https://sketchfab.com,various,per-asset,unclear/varies,varies,2026-11-28,REJECTED,Ambiguous provenance and real-product/military likeness risk
+Real UAV photos/footage,images/video,n/a,n/a,n/a,n/a,n/a,2026-11-28,REJECTED,Not required; no documented redistribution rights; would imply real flight
+Segoe UI font,system font,Windows system font,Microsoft,Windows font EULA,NOT redistributed,n/a,2026-11-28,SYSTEM-ONLY,Referenced by name only; not bundled
+Catch2 3.8.1,test library (FetchContent),https://github.com/catchorg/Catch2,Catch2 authors,BSL-1.0,not vendored,n/a,2026-11-28,ACCEPTED (pre-existing),Pinned by SHA256
+nlohmann_json 3.11.3,library (FetchContent),https://github.com/nlohmann/json,Niels Lohmann,MIT,not vendored,n/a,2026-11-28,ACCEPTED (pre-existing),Pinned by SHA256

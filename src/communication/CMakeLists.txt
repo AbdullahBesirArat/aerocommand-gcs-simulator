@@ -1,0 +1,12 @@
+add_library(aerocommand_communication INTERFACE)
+add_library(AeroCommand::Communication ALIAS aerocommand_communication)
+target_compile_features(aerocommand_communication INTERFACE cxx_std_20)
+target_include_directories(aerocommand_communication INTERFACE ${CMAKE_CURRENT_SOURCE_DIR}/include)
+
+add_library(aerocommand_udp STATIC udp.cpp)
+add_library(AeroCommand::Udp ALIAS aerocommand_udp)
+target_link_libraries(aerocommand_udp PUBLIC AeroCommand::Communication)
+if(WIN32)
+    target_link_libraries(aerocommand_udp PRIVATE ws2_32)
+endif()
+aerocommand_configure_target(aerocommand_udp)

@@ -1,0 +1,38 @@
+# Out-of-source CMake builds and fetched dependencies
+/build/
+/build-*/
+/out/
+/CMakeUserPresets.json
+/CMakeFiles/
+/CMakeCache.txt
+/cmake_install.cmake
+/CTestTestfile.cmake
+/Testing/
+/compile_commands.json
+/.qt/
+/_deps/
+
+# Local editor state and operating-system metadata
+/.vs/
+/.vscode/
+*.user
+*.user.*
+.DS_Store
+Thumbs.db
+
+# Generated binaries and diagnostics
+*.exe
+*.dll
+*.pdb
+*.obj
+*.o
+*.a
+*.lib
+*.so
+*.so.*
+*.dylib
+*.log
+
+# Python bytecode
+__pycache__/
+*.pyc

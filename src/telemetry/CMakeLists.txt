@@ -1,0 +1,5 @@
+add_library(aerocommand_telemetry STATIC telemetry.cpp)
+add_library(AeroCommand::Telemetry ALIAS aerocommand_telemetry)
+target_link_libraries(aerocommand_telemetry PUBLIC AeroCommand::Domain)
+target_include_directories(aerocommand_telemetry PUBLIC ${CMAKE_CURRENT_SOURCE_DIR}/include)
+aerocommand_configure_target(aerocommand_telemetry)

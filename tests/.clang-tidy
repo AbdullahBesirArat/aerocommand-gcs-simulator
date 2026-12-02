@@ -1,0 +1,4 @@
+InheritParentConfig: true
+# Catch2 TEST_CASE expands to framework-owned static registration. This exception
+# is restricted to tests; production code retains the check.
+Checks: '-bugprone-throwing-static-initialization'

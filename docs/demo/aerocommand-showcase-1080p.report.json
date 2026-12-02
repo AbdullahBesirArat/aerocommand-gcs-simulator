@@ -1,0 +1,223 @@
+{
+  "output": "docs/demo/aerocommand-showcase-1080p.mp4",
+  "bytes": 7643311,
+  "width": 1920,
+  "encoded_fps": 30,
+  "duration_s": 73.37,
+  "unique_frames": 1889,
+  "segments": [
+    {
+      "index": 0,
+      "capture": "<capture-root>/frames",
+      "sim_start": 0.0,
+      "sim_end": 8.0,
+      "unique_frames": 199,
+      "seconds": 8.153,
+      "unique_fps": 24.41,
+      "speed": 1.0,
+      "capture_speed": 1.0,
+      "caption": "",
+      "title": "AeroCommand",
+      "state_filter": "",
+      "telemetry_states": [
+        "Live"
+      ],
+      "camera_modes": [
+        "chase"
+      ],
+      "inset_modes": [
+        "normal"
+      ]
+    },
+    {
+      "index": 1,
+      "capture": "<capture-root>/frames",
+      "sim_start": 8.0,
+      "sim_end": 20.0,
+      "unique_frames": 296,
+      "seconds": 12.129,
+      "unique_fps": 24.4,
+      "speed": 1.0,
+      "capture_speed": 1.0,
+      "caption": "Synthetic 10 Hz telemetry over localhost UDP drives the 3D pose, instruments, map and timeline",
+      "title": "",
+      "state_filter": "",
+      "telemetry_states": [
+        "Live"
+      ],
+      "camera_modes": [
+        "chase",
+        "orbit"
+      ],
+      "inset_modes": [
+        "normal"
+      ]
+    },
+    {
+      "index": 2,
+      "capture": "<capture-root>/frames",
+      "sim_start": 20.0,
+      "sim_end": 31.5,
+      "unique_frames": 282,
+      "seconds": 11.544,
+      "unique_fps": 24.43,
+      "speed": 1.0,
+      "capture_speed": 1.0,
+      "caption": "Original procedural airframe generated in C++ · no third-party models or textures",
+      "title": "",
+      "state_filter": "",
+      "telemetry_states": [
+        "Live"
+      ],
+      "camera_modes": [
+        "orbit"
+      ],
+      "inset_modes": [
+        "normal"
+      ]
+    },
+    {
+      "index": 3,
+      "capture": "<capture-root>/frames",
+      "sim_start": 32.5,
+      "sim_end": 44.0,
+      "unique_frames": 283,
+      "seconds": 11.595,
+      "unique_fps": 24.41,
+      "speed": 1.0,
+      "capture_speed": 1.0,
+      "caption": "Synthetic camera: a second real-time render of the same scene (expand / swap)",
+      "title": "",
+      "state_filter": "",
+      "telemetry_states": [
+        "Live"
+      ],
+      "camera_modes": [
+        "chase",
+        "nose"
+      ],
+      "inset_modes": [
+        "expanded",
+        "normal",
+        "swapped"
+      ]
+    },
+    {
+      "index": 4,
+      "capture": "<capture-root>/frames",
+      "sim_start": 44.0,
+      "sim_end": 50.0,
+      "unique_frames": 150,
+      "seconds": 6.14,
+      "unique_fps": 24.43,
+      "speed": 1.0,
+      "capture_speed": 1.0,
+      "caption": "NOSE view over seeded procedural terrain · not real geography",
+      "title": "",
+      "state_filter": "",
+      "telemetry_states": [
+        "Live"
+      ],
+      "camera_modes": [
+        "nose"
+      ],
+      "inset_modes": [
+        "normal"
+      ]
+    },
+    {
+      "index": 5,
+      "capture": "<capture-root>/frames",
+      "sim_start": 54.0,
+      "sim_end": 66.0,
+      "unique_frames": 296,
+      "seconds": 12.129,
+      "unique_fps": 24.4,
+      "speed": 1.0,
+      "capture_speed": 1.0,
+      "caption": "Offline map: planned route is local only; the simulator flies a fixed demo profile",
+      "title": "",
+      "state_filter": "",
+      "telemetry_states": [
+        "Live"
+      ],
+      "camera_modes": [
+        "chase",
+        "nose"
+      ],
+      "inset_modes": [
+        "normal"
+      ]
+    },
+    {
+      "index": 6,
+      "capture": "<capture-root>/frames",
+      "sim_start": 88.0,
+      "sim_end": 95.0,
+      "unique_frames": 195,
+      "seconds": 7.986,
+      "unique_fps": 24.42,
+      "speed": 1.0,
+      "capture_speed": 1.0,
+      "caption": "Descent and landing at T+95 s",
+      "title": "",
+      "state_filter": "Live",
+      "telemetry_states": [
+        "Live"
+      ],
+      "camera_modes": [
+        "chase"
+      ],
+      "inset_modes": [
+        "normal"
+      ]
+    },
+    {
+      "index": 7,
+      "capture": "<capture-root>/frames",
+      "sim_start": 95.0,
+      "sim_end": 95.0,
+      "unique_frames": 110,
+      "seconds": 4.507,
+      "unique_fps": 24.4,
+      "speed": 1.0,
+      "capture_speed": 1.0,
+      "caption": "Link lost → STALE: last-known values held and labelled, camera feed marked stale",
+      "title": "",
+      "state_filter": "Stale",
+      "telemetry_states": [
+        "Stale"
+      ],
+      "camera_modes": [
+        "chase"
+      ],
+      "inset_modes": [
+        "normal"
+      ]
+    },
+    {
+      "index": 8,
+      "capture": "<capture-root>/frames",
+      "sim_start": 95.0,
+      "sim_end": 95.0,
+      "unique_frames": 78,
+      "seconds": 3.189,
+      "unique_fps": 24.46,
+      "speed": 1.0,
+      "capture_speed": 1.0,
+      "caption": "",
+      "title": "Simulation only",
+      "state_filter": "Stale",
+      "telemetry_states": [
+        "Stale"
+      ],
+      "camera_modes": [
+        "chase"
+      ],
+      "inset_modes": [
+        "normal"
+      ]
+    }
+  ],
+  "note": "Frames repeated to reach the encoded FPS; no interpolation or generated imagery."
+}

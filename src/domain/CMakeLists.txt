@@ -1,0 +1,5 @@
+add_library(aerocommand_domain STATIC aircraft_state.cpp motion.cpp demo_flight.cpp mission.cpp mission_route.cpp)
+add_library(AeroCommand::Domain ALIAS aerocommand_domain)
+target_compile_features(aerocommand_domain PUBLIC cxx_std_20)
+target_include_directories(aerocommand_domain PUBLIC ${CMAKE_CURRENT_SOURCE_DIR}/include)
+aerocommand_configure_target(aerocommand_domain)

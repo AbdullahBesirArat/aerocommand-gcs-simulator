@@ -1,0 +1,26 @@
+{
+  "description": "AeroCommand showcase cut. All segments come from one genuine 1920x1080 capture (scripts/run_demo.ps1, speed 1). Paths are relative to the capture output directory passed via --capture-root.",
+  "fade": 0.5,
+  "segments": [
+    {"capture": "frames", "start": 0.0, "end": 8.0,
+     "title": "AeroCommand",
+     "subtitle": "C++20 · Qt 6 · Qt Quick 3D UAV ground-control simulator · simulation only"},
+    {"capture": "frames", "start": 8.0, "end": 20.0,
+     "caption": "Synthetic 10 Hz telemetry over localhost UDP drives the 3D pose, instruments, map and timeline"},
+    {"capture": "frames", "start": 20.0, "end": 31.5,
+     "caption": "Original procedural airframe generated in C++ · no third-party models or textures"},
+    {"capture": "frames", "start": 32.5, "end": 44.0,
+     "caption": "Synthetic camera: a second real-time render of the same scene (expand / swap)"},
+    {"capture": "frames", "start": 44.0, "end": 50.0,
+     "caption": "NOSE view over seeded procedural terrain · not real geography"},
+    {"capture": "frames", "start": 54.0, "end": 66.0,
+     "caption": "Offline map: planned route is local only; the simulator flies a fixed demo profile"},
+    {"capture": "frames", "start": 88.0, "end": 95.0, "state": "Live",
+     "caption": "Descent and landing at T+95 s"},
+    {"capture": "frames", "start": 95.0, "end": 95.0, "state": "Stale", "skip": 0.0, "take": 4.5,
+     "caption": "Link lost → STALE: last-known values held and labelled, camera feed marked stale"},
+    {"capture": "frames", "start": 95.0, "end": 95.0, "state": "Stale", "skip": 4.6, "take": 3.2,
+     "title": "Simulation only",
+     "subtitle": "Synthetic data · no vehicle command path · not flight software"}
+  ]
+}
